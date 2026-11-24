@@ -248,3 +248,6 @@ html[data-lang="en"] .l-ja { display: none !important; }
 .cc { display: inline-block; margin-left: .3rem; padding: 0 .3rem; border: 1px solid var(--line); border-radius: 3px;
   color: var(--muted); font: 700 .62rem/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; vertical-align: .12em; }
 .switches + .switches { margin-top: -6px; }
+
+/* sister-site nav link: footer keeps it on narrow screens */
+@media (max-width: 600px) { .site-header nav .nav-sister { display: none; } }

@@ -33,6 +33,8 @@ GA_ID = os.environ.get("GA_MEASUREMENT_ID", "").strip()
 if GA_ID and not re.fullmatch(r"G-[A-Z0-9]+", GA_ID):
     raise SystemExit(f"invalid GA_MEASUREMENT_ID: {GA_ID!r}")
 
+ISSCC_VIS = "https://kentaroy47.github.io/isscc-vis/"  # sister site, linked from nav + footer
+
 EDITION_EN = {"live": "2022–2026 LIVE", "2021-2025": "2021–2025 Final"}
 EDITIONS = [dict(e, en=EDITION_EN[e["id"]]) for e in _EDITIONS]
 
@@ -249,7 +251,7 @@ def layout(pg, title_ja, title_en, body):
 <a class="skip-link" href="#main">{T("本文へ移動", "Skip to content")}</a>
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="{h('index.html')}" aria-label="TopSSCS">Top<span>SSCS</span></a>
-<nav aria-label="Main"><a href="{h('index.html')}">{T("ランキング", "Rankings")}</a><a href="{h('methodology.html')}">{T("集計方法", "Methodology")}</a>
+<nav aria-label="Main"><a href="{h('index.html')}">{T("ランキング", "Rankings")}</a><a href="{h('methodology.html')}">{T("集計方法", "Methodology")}</a><a class="nav-sister" href="{ISSCC_VIS}">{T("ISSCC 2027 採択統計", "ISSCC 2027 Stats")}</a>
 <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch to English"><span class="l-ja" lang="en">EN</span><span class="l-en" lang="ja">日本語</span></button></nav>
 </div></header>
 <main id="main" class="page-shell">
@@ -259,6 +261,7 @@ def layout(pg, title_ja, title_en, body):
 <p><strong>TopSSCS</strong> {T("固体回路系トップ国際会議・論文誌における大学・企業の論文活動を可視化",
                               "Paper activity of universities and companies at top solid-state circuits venues")}</p>
 <p>Data: Crossref / OpenAlex · Updated {UPDATED} · <a href="{h('methodology.html')}">{T("集計ルール", "Methodology")}</a></p>
+<p>{T("関連サイト", "Related")}: <a href="{ISSCC_VIS}">{T("ISSCC 2027 採択統計（所属・国・著者別）", "ISSCC 2027 accepted paper statistics by affiliation, country and author")}</a></p>
 <p class="footer-disclaimer">{T(
     f"本サイトは {creator} がAIを活用して作成しました。内容には誤りが含まれる可能性があります。正確な情報は原論文・公式情報をご確認ください。",
     f"Created by {creator} with the assistance of AI. This site may contain errors. Please verify information against the original papers and official sources.")}</p>
