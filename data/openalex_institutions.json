@@ -8749,5 +8749,232 @@
 "lineage": [
 "I168639165"
 ]
+},
+"I135310074": {
+"name": "University of Wisconsin–Madison",
+"cc": "US",
+"type": "education",
+"lineage": [
+"I135310074"
+]
+},
+"I37461747": {
+"name": "Wuhan University",
+"cc": "CN",
+"type": "education",
+"lineage": [
+"I37461747"
+]
+},
+"I183519381": {
+"name": "Capital Medical University",
+"cc": "CN",
+"type": "education",
+"lineage": [
+"I183519381"
+]
+},
+"I166825849": {
+"name": "Tampere University",
+"cc": "FI",
+"type": "education",
+"lineage": [
+"I166825849"
+]
+},
+"I686019": {
+"name": "AGH University of Krakow",
+"cc": "PL",
+"type": "education",
+"lineage": [
+"I686019"
+]
+},
+"I142476485": {
+"name": "École Polytechnique",
+"cc": "FR",
+"type": "education",
+"lineage": [
+"I142476485",
+"I4210145102"
+]
+},
+"I59433898": {
+"name": "Brunel University of London",
+"cc": "GB",
+"type": "education",
+"lineage": [
+"I124357947",
+"I59433898"
+]
+},
+"I88155538": {
+"name": "Universidad de Navarra",
+"cc": "ES",
+"type": "education",
+"lineage": [
+"I88155538"
+]
+},
+"I20382870": {
+"name": "Missouri University of Science and Technology",
+"cc": "US",
+"type": "education",
+"lineage": [
+"I20382870"
+]
+},
+"I4387154757": {
+"name": "Université Nice Sophia Antipolis",
+"cc": "FR",
+"type": "education",
+"lineage": [
+"I201841394",
+"I4387154757"
+]
+},
+"I87653560": {
+"name": "VTT Technical Research Centre of Finland",
+"cc": "FI",
+"type": "nonprofit",
+"lineage": [
+"I4210089493",
+"I87653560"
+]
+},
+"I155671955": {
+"name": "Korea Atomic Energy Research Institute",
+"cc": "KR",
+"type": "facility",
+"lineage": [
+"I155671955",
+"I27494661",
+"I2801339556",
+"I4210144908",
+"I4387152098"
+]
+},
+"I69356397": {
+"name": "Xi’an Jiaotong-Liverpool University",
+"cc": "CN",
+"type": "education",
+"lineage": [
+"I69356397"
+]
+},
+"I24201400": {
+"name": "Chengdu University of Information Technology",
+"cc": "CN",
+"type": "education",
+"lineage": [
+"I24201400"
+]
+},
+"I4210106926": {
+"name": "Max-Planck-Institut für Nachhaltige Materialien",
+"cc": "DE",
+"type": "facility",
+"lineage": [
+"I149899117",
+"I4210106926"
+]
+},
+"I121345201": {
+"name": "Instituto de Engenharia de Sistemas e Computadores Investigação e Desenvolvimento",
+"cc": "PT",
+"type": "nonprofit",
+"lineage": [
+"I121345201",
+"I4210125590"
+]
+},
+"I2972652528": {
+"name": "FHNW University of Applied Sciences and Arts Northwestern Switzerland",
+"cc": "CH",
+"type": "education",
+"lineage": [
+"I2972652528"
+]
+},
+"I3019244752": {
+"name": "Laboratoire d’Innovation pour les Technologies des Énergies Nouvelles et les nanomatériaux",
+"cc": "FR",
+"type": "government",
+"lineage": [
+"I2738703131",
+"I3019244752",
+"I4210127723"
+]
+},
+"I4210122671": {
+"name": "Laboratoire de Physique des Interfaces et des Couches Minces",
+"cc": "FR",
+"type": "facility",
+"lineage": [
+"I1294671590",
+"I142476485",
+"I4210095849",
+"I4210122671",
+"I4210145102"
+]
+},
+"I4405266956": {
+"name": "Center for Advancing Electronics Dresden",
+"cc": "DE",
+"type": "facility",
+"lineage": [
+"I4405266956",
+"I78650965"
+]
+},
+"I4396570619": {
+"name": "Great Bay University",
+"cc": "CN",
+"type": "education",
+"lineage": [
+"I4396570619"
+]
+},
+"I4210136922": {
+"name": "Fraunhofer Institute for Applied and Integrated Security",
+"cc": "DE",
+"type": "facility",
+"lineage": [
+"I4210136922",
+"I4923324"
+]
+},
+"I201841394": {
+"name": "Université Côte d'Azur",
+"cc": "FR",
+"type": "education",
+"lineage": [
+"I201841394"
+]
+},
+"I4210127723": {
+"name": "Direction des Energies",
+"cc": "FR",
+"type": "government",
+"lineage": [
+"I2738703131",
+"I4210127723"
+]
+},
+"I4210125590": {
+"name": "Institute for Systems Engineering and Computers",
+"cc": "PT",
+"type": "nonprofit",
+"lineage": [
+"I4210125590"
+]
+},
+"I4210089493": {
+"name": "Ministry of Economic Affairs and Employment",
+"cc": "FI",
+"type": "government",
+"lineage": [
+"I4210089493"
+]
 }
 }

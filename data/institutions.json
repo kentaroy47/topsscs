@@ -624,6 +624,11 @@
 "cc": "AE",
 "type": "education"
 },
+"I121345201": {
+"name": "Instituto de Engenharia de Sistemas e Computadores Investigação e Desenvolvimento",
+"cc": "PT",
+"type": "nonprofit"
+},
 "I121797337": {
 "name": "Leiden University",
 "cc": "NL",
@@ -879,6 +884,11 @@
 "cc": "CH",
 "type": "company"
 },
+"I135310074": {
+"name": "University of Wisconsin–Madison",
+"cc": "US",
+"type": "education"
+},
 "I135428043": {
 "name": "Cisco Systems (United States)",
 "cc": "US",
@@ -957,6 +967,11 @@
 "I14245010": {
 "name": "University of Kragujevac",
 "cc": "RS",
+"type": "education"
+},
+"I142476485": {
+"name": "École Polytechnique",
+"cc": "FR",
 "type": "education"
 },
 "I142910587": {
@@ -1119,6 +1134,11 @@
 "cc": "US",
 "type": "education"
 },
+"I155671955": {
+"name": "Korea Atomic Energy Research Institute",
+"cc": "KR",
+"type": "facility"
+},
 "I155781252": {
 "name": "University of South Carolina",
 "cc": "US",
@@ -1247,6 +1267,11 @@
 "I16609230": {
 "name": "Hunan University",
 "cc": "CN",
+"type": "education"
+},
+"I166825849": {
+"name": "Tampere University",
+"cc": "FI",
 "type": "education"
 },
 "I16733864": {
@@ -1436,6 +1461,11 @@
 },
 "I183067930": {
 "name": "Shanghai Jiao Tong University",
+"cc": "CN",
+"type": "education"
+},
+"I183519381": {
+"name": "Capital Medical University",
 "cc": "CN",
 "type": "education"
 },
@@ -1654,6 +1684,11 @@
 "cc": "CH",
 "type": "education"
 },
+"I20382870": {
+"name": "Missouri University of Science and Technology",
+"cc": "US",
+"type": "education"
+},
 "I204250578": {
 "name": "University of California, Irvine",
 "cc": "US",
@@ -1776,6 +1811,11 @@
 },
 "I24185976": {
 "name": "Sichuan University",
+"cc": "CN",
+"type": "education"
+},
+"I24201400": {
+"name": "Chengdu University of Information Technology",
 "cc": "CN",
 "type": "education"
 },
@@ -1964,6 +2004,11 @@
 "cc": "KR",
 "type": "education"
 },
+"I2972652528": {
+"name": "FHNW University of Applied Sciences and Arts Northwestern Switzerland",
+"cc": "CH",
+"type": "education"
+},
 "I3004594783": {
 "name": "Institute of High Performance Computing",
 "cc": "SG",
@@ -1978,6 +2023,11 @@
 "name": "Jožef Stefan Institute",
 "cc": "SI",
 "type": "facility"
+},
+"I3019244752": {
+"name": "Laboratoire d’Innovation pour les Technologies des Énergies Nouvelles et les nanomatériaux",
+"cc": "FR",
+"type": "government"
 },
 "I3019848993": {
 "name": "Mines Saint-Étienne",
@@ -2096,6 +2146,11 @@
 },
 "I36399199": {
 "name": "Nanjing University of Science and Technology",
+"cc": "CN",
+"type": "education"
+},
+"I37461747": {
+"name": "Wuhan University",
 "cc": "CN",
 "type": "education"
 },
@@ -2409,6 +2464,11 @@
 "cc": "US",
 "type": "company"
 },
+"I4210106926": {
+"name": "Max-Planck-Institut für Nachhaltige Materialien",
+"cc": "DE",
+"type": "facility"
+},
 "I4210107475": {
 "name": "CUNY Advanced Science Research Center",
 "cc": "US",
@@ -2568,6 +2628,11 @@
 "name": "NaMLab (Germany)",
 "cc": "DE",
 "type": "company"
+},
+"I4210122671": {
+"name": "Laboratoire de Physique des Interfaces et des Couches Minces",
+"cc": "FR",
+"type": "facility"
 },
 "I4210122954": {
 "name": "MIT Lincoln Laboratory",
@@ -2742,6 +2807,11 @@
 "I4210136793": {
 "name": "Peng Cheng Laboratory",
 "cc": "CN",
+"type": "facility"
+},
+"I4210136922": {
+"name": "Fraunhofer Institute for Applied and Integrated Security",
+"cc": "DE",
 "type": "facility"
 },
 "I4210137199": {
@@ -3104,6 +3174,11 @@
 "cc": "",
 "type": "facility"
 },
+"I4387154757": {
+"name": "Université Nice Sophia Antipolis",
+"cc": "FR",
+"type": "education"
+},
 "I4387154962": {
 "name": "1QBit",
 "cc": "",
@@ -3193,6 +3268,11 @@
 "name": "PQShield (United Kingdom)",
 "cc": "",
 "type": "company"
+},
+"I4396570619": {
+"name": "Great Bay University",
+"cc": "CN",
+"type": "education"
 },
 "I4400008976": {
 "name": "Allegro (Poland)",
@@ -3302,6 +3382,11 @@
 "I4405265088": {
 "name": "Institut interdisciplinaire d'innovation technologique",
 "cc": "CA",
+"type": "facility"
+},
+"I4405266956": {
+"name": "Center for Advancing Electronics Dresden",
+"cc": "DE",
 "type": "facility"
 },
 "I4405267400": {
@@ -3554,6 +3639,11 @@
 "cc": "GR",
 "type": "education"
 },
+"I55952717": {
+"name": "Universitat Rovira i Virgili",
+"cc": "ES",
+"type": "education"
+},
 "I57206974": {
 "name": "New York University",
 "cc": "US",
@@ -3582,6 +3672,11 @@
 "I59270414": {
 "name": "Indian Institute of Science Bangalore",
 "cc": "IN",
+"type": "education"
+},
+"I59433898": {
+"name": "Brunel University of London",
+"cc": "GB",
 "type": "education"
 },
 "I59692284": {
@@ -3654,6 +3749,11 @@
 "cc": "KR",
 "type": "education"
 },
+"I686019": {
+"name": "AGH University of Krakow",
+"cc": "PL",
+"type": "education"
+},
 "I68618741": {
 "name": "Polytechnic University of Bari",
 "cc": "IT",
@@ -3667,6 +3767,11 @@
 "I68947357": {
 "name": "Université de Strasbourg",
 "cc": "FR",
+"type": "education"
+},
+"I69356397": {
+"name": "Xi’an Jiaotong-Liverpool University",
+"cc": "CN",
 "type": "education"
 },
 "I70348806": {
@@ -3944,6 +4049,11 @@
 "cc": "CN",
 "type": "education"
 },
+"I87653560": {
+"name": "VTT Technical Research Centre of Finland",
+"cc": "FI",
+"type": "nonprofit"
+},
 "I878454856": {
 "name": "Hasselt University",
 "cc": "BE",
@@ -3958,6 +4068,11 @@
 "name": "Teledyne Technologies (United States)",
 "cc": "US",
 "type": "company"
+},
+"I88155538": {
+"name": "Universidad de Navarra",
+"cc": "ES",
+"type": "education"
 },
 "I881766915": {
 "name": "Nanjing University",
@@ -4117,6 +4232,11 @@
 "I95674353": {
 "name": "UCLouvain",
 "cc": "BE",
+"type": "education"
+},
+"I9617848": {
+"name": "Universitat Politècnica de Catalunya",
+"cc": "ES",
 "type": "education"
 },
 "I97018004": {
